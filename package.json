@@ -1,0 +1,37 @@
+{
+  "name": "tomato-ai-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Internal OpenAI-compatible LLM Gateway, Control Plane, Semantic Cache, Guardrails, Observability, Eval Runner, and Refund Agent for Tomato.",
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "db:migrate": "node --env-file-if-exists=.env --experimental-strip-types src/db/migrate.ts",
+    "db:seed": "node --env-file-if-exists=.env --experimental-strip-types src/db/seed.ts",
+    "load-test": "node --experimental-strip-types scripts/load-test.ts"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "ioredis": "^5.4.2",
+    "lucide-react": "^0.475.0",
+    "next": "^15.2.3",
+    "pg": "^8.13.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.9",
+    "@types/node": "^22.13.5",
+    "@types/pg": "^8.11.11",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "tailwindcss": "^4.0.9",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.7"
+  }
+}
