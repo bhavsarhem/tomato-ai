@@ -12,24 +12,24 @@ export function getConfiguredProviders(): ProviderModelConfig[] {
   if (config.providers.groqApiKey) {
     list.push({
       provider: "groq",
-      model: "llama-3.3-70b-versatile",
+      model: "openai/gpt-oss-120b",
       baseUrl: "https://api.groq.com/openai/v1/chat/completions",
       apiKey: config.providers.groqApiKey,
-      inputCostUsdPer1M: 0.59,
-      outputCostUsdPer1M: 0.79,
+      inputCostUsdPer1M: 0.15,
+      outputCostUsdPer1M: 0.6,
       expectedLatencyMs: 320,
-      qualityRank: 85,
+      qualityRank: 88,
       supportsTools: true,
     });
     list.push({
       provider: "groq-fast",
-      model: "llama-3.1-8b-instant",
+      model: "openai/gpt-oss-20b",
       baseUrl: "https://api.groq.com/openai/v1/chat/completions",
       apiKey: config.providers.groqApiKey,
       inputCostUsdPer1M: 0.05,
-      outputCostUsdPer1M: 0.08,
+      outputCostUsdPer1M: 0.1,
       expectedLatencyMs: 160,
-      qualityRank: 70,
+      qualityRank: 75,
       supportsTools: true,
     });
   }
@@ -37,13 +37,13 @@ export function getConfiguredProviders(): ProviderModelConfig[] {
   if (config.providers.geminiApiKey) {
     list.push({
       provider: "gemini",
-      model: "gemini-2.5-flash",
+      model: "gemini-3.5-flash-lite",
       baseUrl:
         "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
       apiKey: config.providers.geminiApiKey,
-      inputCostUsdPer1M: 0.15,
-      outputCostUsdPer1M: 0.6,
-      expectedLatencyMs: 420,
+      inputCostUsdPer1M: 0.1,
+      outputCostUsdPer1M: 0.4,
+      expectedLatencyMs: 380,
       qualityRank: 92,
       supportsTools: true,
     });

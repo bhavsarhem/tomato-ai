@@ -363,7 +363,7 @@ export default function TomatoConsole() {
     <div className="min-h-screen bg-slate-950 text-slate-100">
       {/* Header */}
       <header className="border-b border-slate-800 bg-slate-900/70 backdrop-blur">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-4 sm:px-6">
           <div className="flex items-center gap-3">
             <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-rose-600 font-bold text-white shadow-lg shadow-rose-600/20">
               T
@@ -397,7 +397,7 @@ export default function TomatoConsole() {
         </div>
 
         {/* Navigation Tabs */}
-        <div className="mx-auto flex max-w-7xl gap-1 px-6">
+        <div className="mx-auto flex max-w-7xl gap-1 overflow-x-auto px-4 sm:px-6">
           {[
             { id: "observability", label: "Observability", icon: Activity },
             { id: "teams", label: "Teams & Policies", icon: Users },
@@ -411,7 +411,7 @@ export default function TomatoConsole() {
               <button
                 key={item.id}
                 onClick={() => setTab(item.id as TabId)}
-                className={`flex items-center gap-2 border-b-2 px-4 py-2.5 text-sm font-medium transition ${
+                className={`flex shrink-0 items-center gap-2 whitespace-nowrap border-b-2 px-3 py-2.5 text-sm font-medium transition sm:px-4 ${
                   active
                     ? "border-rose-500 text-rose-400"
                     : "border-transparent text-slate-400 hover:text-slate-200"
